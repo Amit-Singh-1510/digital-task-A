@@ -1,0 +1,56 @@
+[
+  {
+    "id": "autonomous-agents",
+    "icon": "cpu",
+    "title": "Autonomous Agent Swarms",
+    "shortDesc": "Deploy self-correcting agent teams that execute multi-step business logic with enterprise guardrails.",
+    "fullDesc": "ApexFlow AI enables enterprise engineering teams to orchestrate stateful AI agent clusters. Agents automatically break down goals, invoke APIs, handle exceptions, and log deterministic audit trails.",
+    "badge": "Core Engine",
+    "metrics": "10x Faster Execution"
+  },
+  {
+    "id": "event-orchestration",
+    "icon": "zap",
+    "title": "Real-Time Event Stream Pipeline",
+    "shortDesc": "Trigger autonomous agent execution from Kafka, Webhooks, WebSockets, or SQL database mutations in under 5ms.",
+    "fullDesc": "Connect your enterprise event bus directly to ApexFlow agent clusters. Process millions of unstructured signals with real-time semantic parsing and instant automated action.",
+    "badge": "Real-Time",
+    "metrics": "< 5ms Latency"
+  },
+  {
+    "id": "enterprise-governance",
+    "icon": "shield-check",
+    "title": "Zero-Trust Security & Guardrails",
+    "shortDesc": "SOC2 Type II, HIPAA, and GDPR compliant with air-gapped deployment and fine-grained RBAC access control.",
+    "fullDesc": "Never compromise on enterprise data safety. Enforce strict prompt injection shields, deterministic PII redaction, and policy compliance engines before model execution.",
+    "badge": "Enterprise Ready",
+    "metrics": "99.99% SLA"
+  },
+  {
+    "id": "human-in-loop",
+    "icon": "user-check",
+    "title": "Human-in-the-Loop Supervision",
+    "shortDesc": "Set custom confidence thresholds that seamlessly route low-certainty decisions to human approval portals.",
+    "fullDesc": "Combine machine velocity with human oversight. Approvers receive rich interactive diffs and context in Slack, Microsoft Teams, or custom web dashboards.",
+    "badge": "Governance",
+    "metrics": "100% Auditability"
+  },
+  {
+    "id": "multi-model-routing",
+    "icon": "layers",
+    "title": "Dynamic Multi-LLM Gateway",
+    "shortDesc": "Automatically route prompts to optimal models (Gemini 1.5, Claude 3.5, GPT-4o, Local Llama 3) based on cost and latency SLAs.",
+    "fullDesc": "Avoid model lock-in and optimize API expenditures by up to 60% with intelligent semantic fallback and prompt caching architecture.",
+    "badge": "Cost Savings",
+    "metrics": "60% Cost Reduction"
+  },
+  {
+    "id": "visual-flow-builder",
+    "icon": "git-branch",
+    "title": "Visual & Code-First Orchestrator",
+    "shortDesc": "Design workflows visually or declare them via Python / TypeScript SDKs with full version control.",
+    "fullDesc": "Unify non-technical domain experts and senior engineers under one platform. Visual changes generate clean declarative YAML/JSON configurations.",
+    "badge": "Developer First",
+    "metrics": "Dual-Mode Canvas"
+  }
+]

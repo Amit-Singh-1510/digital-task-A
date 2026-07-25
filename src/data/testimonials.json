@@ -1,0 +1,23 @@
+[
+  {
+    "quote": "ApexFlow AI cut our customer support resolution pipeline from 4 hours down to 90 seconds while maintaining a 99.4% accuracy rate.",
+    "author": "Elena Rostova",
+    "role": "VP of Engineering",
+    "company": "FinTech Global",
+    "avatar": "ER"
+  },
+  {
+    "quote": "The multi-LLM gateway saved us $140,000 in OpenAI API fees in our first quarter alone while slashing latency across all automated agent workflows.",
+    "author": "Marcus Vance",
+    "role": "Chief Technology Officer",
+    "company": "LogiTech Solutions",
+    "avatar": "MV"
+  },
+  {
+    "quote": "Deploying agent swarms in our HIPAA-compliant environment took less than two days. The human-in-the-loop review interface gives our clinicians total confidence.",
+    "author": "Dr. Sarah Chen",
+    "role": "Head of Clinical AI",
+    "company": "HealthPulse Systems",
+    "avatar": "SC"
+  }
+]

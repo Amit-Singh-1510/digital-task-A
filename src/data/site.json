@@ -1,0 +1,29 @@
+{
+  "company": {
+    "name": "ApexFlow AI",
+    "legalName": "ApexFlow Technologies Inc.",
+    "tagline": "Enterprise AI Workflow & Autonomous Agent Orchestration Platform",
+    "url": "https://apexflow.ai",
+    "logo": "/images/logo.svg",
+    "email": "contact@apexflow.ai",
+    "phone": "+1-800-555-0199",
+    "address": {
+      "street": "100 Innovation Way, Suite 400",
+      "city": "San Francisco",
+      "region": "CA",
+      "postalCode": "94105",
+      "country": "US"
+    },
+    "social": {
+      "twitter": "https://twitter.com/apexflow_ai",
+      "linkedin": "https://linkedin.com/company/apexflow-ai",
+      "github": "https://github.com/apexflow-ai"
+    }
+  },
+  "navLinks": [
+    { "label": "Home", "href": "index.html" },
+    { "label": "Product", "href": "product.html" },
+    { "label": "Pricing", "href": "pricing.html" },
+    { "label": "Contact", "href": "contact.html" }
+  ]
+}

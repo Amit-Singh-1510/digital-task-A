@@ -1,0 +1,84 @@
+{
+  "tiers": [
+    {
+      "id": "starter",
+      "name": "Developer",
+      "tagline": "Ideal for startups and small teams testing AI agent workflows.",
+      "priceMonthly": 49,
+      "priceAnnual": 39,
+      "popular": false,
+      "ctaText": "Start Free Trial",
+      "ctaHref": "contact.html?plan=starter",
+      "features": [
+        "Up to 5 Active Agent Swarms",
+        "50,000 Agent Step Executions / mo",
+        "Community Discord Support",
+        "Standard Cloud Hosting (US/EU)",
+        "Pre-built SaaS Connectors (50+)",
+        "Standard Log Retention (7 days)"
+      ]
+    },
+    {
+      "id": "pro",
+      "name": "Growth Pro",
+      "tagline": "For scaling teams building mission-critical automated pipelines.",
+      "priceMonthly": 199,
+      "priceAnnual": 159,
+      "popular": true,
+      "badge": "Most Popular",
+      "ctaText": "Get Started Now",
+      "ctaHref": "contact.html?plan=pro",
+      "features": [
+        "Up to 25 Active Agent Swarms",
+        "500,000 Agent Step Executions / mo",
+        "Priority 24/7 Slack & Email Support",
+        "Multi-LLM Dynamic Router Gateway",
+        "Human-in-the-Loop Review Portal",
+        "Advanced Security & PII Redaction",
+        "Extended Log Retention (90 days)"
+      ]
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise Scale",
+      "tagline": "For global enterprises requiring custom SLAs, VPC, and dedicated clusters.",
+      "priceMonthly": 899,
+      "priceAnnual": 749,
+      "popular": false,
+      "ctaText": "Contact Sales",
+      "ctaHref": "contact.html?plan=enterprise",
+      "features": [
+        "Unlimited Active Agent Swarms",
+        "Custom Execution Volume & Reserved Throughput",
+        "Dedicated Solutions Architect & 15-min SLA",
+        "Self-Hosted VPC / On-Prem Deployment Option",
+        "Custom Model Fine-Tuning & Air-Gapped LLMs",
+        "SOC2 Type II, HIPAA & ISO 27001 Compliance",
+        "Custom SSO (SAML, Okta, Azure AD)",
+        "Unlimited Audit Trail & SIEM Integration"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How does ApexFlow AI calculate agent step executions?",
+      "answer": "An agent step execution is counted whenever an autonomous agent parses a signal, makes an LLM decision call, executes an API action, or queries an internal data store. Idle monitoring and event listening do not consume step credits."
+    },
+    {
+      "question": "Can we deploy ApexFlow AI inside our own cloud VPC or on-premises?",
+      "answer": "Yes! Our Enterprise tier provides Docker containers, Helm charts, and Terraform modules for one-click deployment into AWS VPC, GCP Project, Azure Subscription, or air-gapped physical infrastructure."
+    },
+    {
+      "question": "Does ApexFlow AI use customer data to train public AI models?",
+      "answer": "Never. We enforce zero-data-retention contracts with underlying LLM vendors. Your prompts, agent logs, and business data are encrypted at rest (AES-256) and in transit (TLS 1.3), isolated within your tenant sandbox."
+    },
+    {
+      "question": "What happens if an agent encounters an unhandled API error?",
+      "answer": "ApexFlow AI features built-in self-correcting logic circuits. If an API call fails or returns an unexpected response, the agent inspects the error trace, applies exponential backoff, or routes the item to human intervention based on your configured policies."
+    },
+    {
+      "question": "Can non-technical team members edit agent rules and workflows?",
+      "answer": "Yes! ApexFlow AI offers a dual-interface model: developers write clean Python/TypeScript scripts, while product managers and domain experts can tweak rules, prompts, and guardrails via our intuitive visual interface."
+    }
+  ]
+}
